@@ -6,12 +6,12 @@ Define each site in a declarative `manifest.toml`, share navbar/footer/theme con
 
 ## Features
 
-- **`manifest.toml`** — declarative site registry: name, path, domain, per-site overrides
-- **Shared config factory** — `createConfig()` merges shared defaults with per-site overrides (sidebar merging included)
+- **`manifest.toml`**; declarative site registry: name, path, domain, per-site overrides
+- **Shared config factory**; `createConfig()` merges shared defaults with per-site overrides (sidebar merging included)
 - **Zod-validated schemas** for site, manifest, and shared config
-- **Incremental builds** — build orchestrator computes affected sites from content changes and skips up-to-date sites via cache
-- **Deploy generators** — Cloudflare Pages config and GitHub Actions workflow generation
-- **Shared content linking** — symlink shared content directories into each site
+- **Incremental builds**; build orchestrator computes affected sites from content changes and skips up-to-date sites via cache
+- **Deploy generators**; Cloudflare Pages config and GitHub Actions workflow generation
+- **Shared content linking**; symlink shared content directories into each site
 
 ## Installation
 
@@ -20,7 +20,7 @@ npm install -g @wyatt/starlight-multi-site
 # or use via npx
 ```
 
-## Usage — CLI
+## Usage: CLI
 
 ```bash
 starlight-multi-site --help
@@ -50,7 +50,7 @@ content_dir = "sites/api/content"
 sidebar = []
 ```
 
-## Usage — config factory
+## Usage: config factory
 
 ```js
 // sites/docs/astro.config.mjs
@@ -69,7 +69,7 @@ The library exports `parseManifest`, `getAffectedSites`, `createCacheManager`, a
 
 ## Peer dependencies
 
-`astro` and `@astrojs/starlight` are optional peers — the CLI works standalone, and the config factory is used inside Starlight sites.
+`astro` and `@astrojs/starlight` are optional peers; the CLI works standalone, and the config factory is used inside Starlight sites.
 
 ## License
 
